@@ -1,0 +1,5 @@
+n 1 total 1 sync 1 scc 1 sc_sync 1 lemma1_bad 0 lemma3_bad 0 by_sink 1
+n 2 total 16 sync 12 scc 9 sc_sync 6 lemma1_bad 0 lemma3_bad 0 by_sink 6 6
+n 3 total 729 sync 549 scc 296 sc_sync 240 lemma1_bad 0 lemma3_bad 0 by_sink 165 144 240
+n 4 total 65536 sync 51520 scc 20958 sc_sync 18648 lemma1_bad 0 lemma3_bad 0 by_sink 10696 7776 14400 18648
+n 5 total 9765625 sync 8063385 scc 2554344 sc_sync 2434320 lemma1_bad 0 lemma3_bad 0 by_sink 1257705 772800 1360800 2237760 2434320
